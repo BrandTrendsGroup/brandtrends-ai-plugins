@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brandtrends": {
+      "type": "http",
+      "url": "https://intelligence.brandtrends.ai/api/mcp"
+    }
+  }
+}

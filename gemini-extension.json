@@ -1,0 +1,12 @@
+{
+  "name": "brandtrends",
+  "version": "1.0.0",
+  "description": "BrandTrends brand-popularity data: brand KPIs per wave, country, gender and age band; demand by product category; the brands an audience also wants or likes.",
+  "mcpServers": {
+    "brandtrends": {
+      "httpUrl": "https://intelligence.brandtrends.ai/api/mcp",
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

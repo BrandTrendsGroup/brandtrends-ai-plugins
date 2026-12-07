@@ -1,0 +1,41 @@
+# BrandTrends
+
+The `brandtrends` MCP server of this extension returns figures from the
+BrandTrends survey: how well brands are known, liked, wanted and bought, per
+survey wave, country, gender and age band, and the product categories and
+other brands their audiences want. The first call opens a browser to sign in
+with your BrandTrends account; if it does not, run `/mcp auth brandtrends`.
+
+## Which tool to call
+
+1. `brandtrends_search_brand` to turn a brand name into a `brand_id`.
+2. `brandtrends_get_access` for the waves (survey periods), countries and
+   groups (gender × age band) the user's subscription covers. Use the latest
+   wave in scope unless the user names one.
+3. Then, for figures:
+   - one brand: `brandtrends_brand_popularity`;
+   - 2 to 5 brands side by side: `brandtrends_compare_brands`;
+   - the best-known brands in a country: `brandtrends_top_brands`
+     (categories from `brandtrends_list_categories`);
+   - one brand over time: `brandtrends_trend_over_waves`;
+   - in which product categories people want the brand:
+     `brandtrends_purchase_by_category`;
+   - the other brands its audience also wants to buy or also likes:
+     `brandtrends_also_want_to_buy`, `brandtrends_also_fan_of`;
+   - who owns it, where it comes from: `brandtrends_brand_profile`.
+4. `brandtrends_methodology` when a definition is needed.
+
+## Rules for the answer
+
+- Quote figures exactly as returned. Never recompute, average, extrapolate
+  or estimate them.
+- A `null` figure is *not available*: say so and give the reason (too few
+  people surveyed, no data, not in the subscription). Never guess it.
+- Write for a non-specialist. Say what each figure means in everyday words
+  first, using the `how_to_read` text of the result, and give the KPI name
+  only in brackets. Never leave BPI, NPS, base, cell or wave unexplained.
+  Write "spring 2026 survey", not "202604".
+- End with a source note that copies the `citation` of every result used
+  (survey period, country, group, number of people surveyed). A bare
+  "Source: BrandTrends" is not enough.
+- The data is for the subscriber's internal use only.

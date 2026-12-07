@@ -1,0 +1,57 @@
+---
+name: brandtrends-brief
+description: Use when the user asks about a brand's popularity, awareness, purchase intent, fans, audience, competitors or licensing potential, or wants a brand brief or comparison backed by BrandTrends survey figures. Calls the BrandTrends tools in the right order and writes a sourced, plain-language answer.
+---
+
+# BrandTrends brief
+
+Answer brand questions with figures from the BrandTrends survey, through the
+`brandtrends` MCP tools of this plugin. If those tools are not available, ask
+the user to connect the plugin's BrandTrends connector and sign in.
+
+## Which tool to call
+
+1. `brandtrends_search_brand` to turn a brand name into a `brand_id`.
+2. `brandtrends_get_access` for the waves (survey periods), countries and
+   groups (gender × age band) the user's subscription covers. Use the latest
+   wave in scope unless the user names one.
+3. Then, for figures:
+   - one brand: `brandtrends_brand_popularity`;
+   - 2 to 5 brands side by side: `brandtrends_compare_brands`;
+   - the best-known brands in a country: `brandtrends_top_brands`
+     (categories from `brandtrends_list_categories`);
+   - one brand over time: `brandtrends_trend_over_waves`;
+   - in which product categories people want the brand:
+     `brandtrends_purchase_by_category`;
+   - the other brands its audience also wants to buy or also likes:
+     `brandtrends_also_want_to_buy`, `brandtrends_also_fan_of`;
+   - who owns it, where it comes from: `brandtrends_brand_profile`.
+4. `brandtrends_methodology` when a definition is needed.
+
+## Rules for the answer
+
+- Quote figures exactly as returned. Never recompute, average, extrapolate
+  or estimate them.
+- A `null` figure is *not available*: say so and give the reason (too few
+  people surveyed, no data, not in the subscription). Never guess it.
+- Write for a non-specialist. Say what each figure means in everyday words
+  first, using the `how_to_read` text of the result, and give the KPI name
+  only in brackets. Never leave BPI, NPS, base, cell or wave unexplained.
+  Write "spring 2026 survey", not "202604".
+- End with a source note that copies the `citation` of every result used
+  (survey period, country, group, number of people surveyed). A bare
+  "Source: BrandTrends" is not enough.
+- The data is for the subscriber's internal use only.
+
+## A brief on a brand
+
+When asked for a brief, use this outline and keep it to one page:
+
+1. **Who it is**: owner, category, origin (`brandtrends_brand_profile`).
+2. **How well it is known and liked today**: the main figures for the
+   group asked about, compared with one or two rivals if useful.
+3. **Trend**: the last waves (`brandtrends_trend_over_waves`).
+4. **Demand**: the product categories where people want it, and the brands
+   its audience also wants.
+5. **Takeaways**: two or three sentences, drawn only from the figures above.
+6. **Sources**: every `citation`.

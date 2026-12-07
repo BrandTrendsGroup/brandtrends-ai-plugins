@@ -1,0 +1,12 @@
+{
+  "name": "brandtrends",
+  "description": "BrandTrends brand-popularity data for Claude.",
+  "owner": { "name": "BrandTrends" },
+  "plugins": [
+    {
+      "name": "brandtrends",
+      "source": "./plugins/brandtrends",
+      "description": "Connects Claude to the BrandTrends MCP server (brand KPIs, demand by product category, related brands) and adds a skill for sourced brand briefs."
+    }
+  ]
+}
