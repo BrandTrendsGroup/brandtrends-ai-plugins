@@ -26,7 +26,20 @@ the user to connect the plugin's BrandTrends connector and sign in.
    - the other brands its audience also wants to buy or also likes:
      `brandtrends_also_want_to_buy`, `brandtrends_also_fan_of`;
    - who owns it, where it comes from: `brandtrends_brand_profile`.
-4. `brandtrends_methodology` when a definition is needed.
+4. Global Pulse, a **paid option** (the brands children name on their own,
+   per sector; not the same measure as awareness): start with
+   `brandtrends_gp_options`, then `brandtrends_gp_top_brands`,
+   `brandtrends_gp_brand_reach`, `brandtrends_gp_trend`,
+   `brandtrends_gp_gender_split` and the other `brandtrends_gp_*` tools.
+   `brandtrends_get_access` lists the user's `paid_options` (`null` means the
+   lookup is temporarily unavailable: retry). If a tool answers
+   `report_not_purchased`, do not try other ways to get the figures: relay the
+   message, the steps and the link to the user in plain words. Never quote a price.
+   Children's habits (pocket money, reading, adverts and influencers, parents'
+   shopping, play, digital, media, superheroes, Christmas presents, and
+   children's daily routine (time use)): the `brandtrends_kids_*` tools, paid
+   options; check `paid_options` first.
+5. `brandtrends_methodology` when a definition is needed.
 
 ## Rules for the answer
 
