@@ -1,6 +1,6 @@
 {
   "name": "brandtrends",
-  "version": "1.3.0",
+  "version": "1.4.1",
   "description": "BrandTrends brand-popularity data in Claude: brand KPIs per wave, country, gender and age band; demand by product category; the brands an audience also wants or likes. Sign in with your BrandTrends account.",
   "author": { "name": "BrandTrends" },
   "homepage": "https://intelligence.brandtrends.ai/developers/mcp",

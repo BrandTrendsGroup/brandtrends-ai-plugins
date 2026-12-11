@@ -44,6 +44,13 @@ with your BrandTrends account; if it does not, run `/mcp auth brandtrends`.
   or estimate them.
 - A `null` figure is *not available*: say so and give the reason (too few
   people surveyed, no data, not in the subscription). Never guess it.
+- Data tools buy brand slices (one brand × wave × country × age band) with
+  credits from the company's balance, once: a slice bought or in the contract
+  is free for good. Every result carries `credits` (`cost`, `balance`,
+  `slices_bought`). If a tool fails with `insufficient_credits`,
+  tell the user the company has run out of credits and must top them up in
+  BrandTrends Intelligence (Account → Credits). Do not retry it. Global Pulse
+  and Kid Consumer tools cost no credits.
 - Write for a non-specialist. Say what each figure means in everyday words
   first, using the `how_to_read` text of the result, and give the KPI name
   only in brackets. Never leave BPI, NPS, base, cell or wave unexplained.
