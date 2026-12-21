@@ -49,8 +49,17 @@ with your BrandTrends account; if it does not, run `/mcp auth brandtrends`.
   is free for good. Every result carries `credits` (`cost`, `balance`,
   `slices_bought`). If a tool fails with `insufficient_credits`,
   tell the user the company has run out of credits and must top them up in
-  BrandTrends Intelligence (Account → Credits). Do not retry it. Global Pulse
+  BrandTrends Intelligence (Account → API key). Do not retry it. Global Pulse
   and Kid Consumer tools cost no credits.
+- Long rankings (`brandtrends_top_brands`, `brandtrends_favourites`) come one
+  page at a time: fetch the next page with `offset` = the result's
+  `next_offset`, only when the user needs it. Before a page that may buy
+  many slices, price it with `dry_run: true`, tell the user the cost, and
+  pass `max_credits` so it cannot spend more. On `credit_limit_exceeded`,
+  tell the user what it would cost; do not raise the cap on your own. With
+  `limit_source: company`, the company's own limit per call refused it:
+  only its managers can raise it (Account → API key); suggest a smaller
+  page (`n`) instead.
 - Write for a non-specialist. Say what each figure means in everyday words
   first, using the `how_to_read` text of the result, and give the KPI name
   only in brackets. Never leave BPI, NPS, base, cell or wave unexplained.

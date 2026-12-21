@@ -21,6 +21,10 @@ then install **brandtrends**. In Claude Code:
 
 Then sign in to the BrandTrends connector when Claude asks.
 
+On claude.ai (web, then desktop and mobile), without the plugin:
+[Add BrandTrends to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=BrandTrends&connectorUrl=https%3A%2F%2Fintelligence.brandtrends.ai%2Fapi%2Fmcp)
+opens the *Add custom connector* dialog already filled in.
+
 ## Gemini CLI
 
 This repository is also a Gemini CLI extension:
