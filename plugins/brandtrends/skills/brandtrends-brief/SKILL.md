@@ -39,7 +39,17 @@ the user to connect the plugin's BrandTrends connector and sign in.
    shopping, play, digital, media, superheroes, Christmas presents, and
    children's daily routine (time use)): the `brandtrends_kids_*` tools, paid
    options; check `paid_options` first.
-5. `brandtrends_methodology` when a definition is needed.
+5. LicenseSelector (`brandtrends_ls_*`, listed only for people who have it):
+   which brands to license for a brief (`brandtrends_ls_find_three_brands`,
+   `brandtrends_ls_rank_brands`), how one brand fits
+   (`brandtrends_ls_score_brand`, `brandtrends_ls_improve_match`,
+   `brandtrends_ls_similar_brands`), or which product categories suit a brand
+   (`brandtrends_ls_category_opportunities`). Each costs a flat fee plus the
+   brand slices returned: call with `dry_run` first and tell the user the
+   price. A first run can take about a minute; after a timeout, call again
+   with the same input (no second fee). The scores are estimates for a
+   choice, never survey percentages.
+6. `brandtrends_methodology` when a definition is needed.
 
 ## Rules for the answer
 
