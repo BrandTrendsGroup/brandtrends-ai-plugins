@@ -77,4 +77,6 @@ with your BrandTrends account; if it does not, run `/mcp auth brandtrends`.
 - End with a source note that copies the `citation` of every result used
   (survey period, country, group, number of people surveyed). A bare
   "Source: BrandTrends" is not enough.
-- The data is for the subscriber's internal use only.
+- The data is for the subscriber's use. Selected figures may go in their own
+  presentations to business partners, with BrandTrends credited; publishing
+  or redistributing the data needs BrandTrends' written agreement.
